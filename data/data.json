@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T02:45:10+00:00",
+  "generated_at": "2026-12-04T03:00:06+00:00",
   "source_file": "Bosch HC - v2+FSM standard requirements.xlsx",
   "source_sheet": "v2 new",
   "row_count": 113,
@@ -1438,10 +1438,10 @@
       "roadmap": "Q2/27",
       "next_steps": "Influence Request Exists",
       "comments": "recheck with Bosch priority\n10.11.26 YV : What all actions are needed in Involved parties on this Quick View? Quick View UI is not optimized for having entire detail page functionality, however based on the above feedback we can check this on our side.\n17nov Only visualisation would be enough",
-      "bosch_reference": "",
+      "bosch_reference": "https://rb-tracker.bosch.com/tracker03/browse/TFMING-25017",
       "influence": "X",
       "sap_reference": "https://influence.sap.com/sap/ino/#/idea/376051",
-      "help": "",
+      "help": "Mirko",
       "id": "fff811eac4de"
     },
     {
@@ -1459,7 +1459,7 @@
       "bosch_reference": "https://rb-tracker.bosch.com/tracker03/browse/TFMING-40598",
       "influence": "X",
       "sap_reference": "https://influence.sap.com/sap/ino/#/idea/367613",
-      "help": "",
+      "help": "Mirko",
       "id": "957589ed5246"
     },
     {
@@ -1477,7 +1477,7 @@
       "bosch_reference": "",
       "influence": "",
       "sap_reference": "",
-      "help": "",
+      "help": "Mirko",
       "id": "945d9f5fa9d6"
     },
     {
@@ -1495,7 +1495,7 @@
       "bosch_reference": "",
       "influence": "X",
       "sap_reference": "https://influence.sap.com/sap/ino/#/idea/380122",
-      "help": "",
+      "help": "Mirko - recheck critaclity with business",
       "id": "b811a53837b8"
     },
     {
@@ -1507,13 +1507,13 @@
       "priority": "High",
       "in_progress": "In Progress",
       "incident_id": "",
-      "roadmap": "",
+      "roadmap": "2026-12-12",
       "next_steps": "Will check with Yogesh - check if for determinations sales arrangement fields can be a part of Assignment block\n24.11.26 Determination at Sales arragement level",
-      "comments": "24-08 2026- Already in progress\nrecheck progress\nUCse case: 2 extension fields at Sales area level - Customer development ( Toggle)  and Validity date , if Validity Date expired that Customer development should be reset/changed\n09-nov 26 - missing in autoflow , no determination at Sales arrangment level",
+      "comments": "24-08 2026- Already in progress\nrecheck progress\nUCse case: 2 extension fields at Sales area level - Customer development ( Toggle)  and Validity date , if Validity Date expired that Customer development should be reset/changed\n09-nov 26 - missing in autoflow , no determination at Sales arrangment level \n19 niov 26 - on 12th of December deployment",
       "bosch_reference": "https://rb-tracker.bosch.com/tracker03/browse/TFMING-43877",
       "influence": "X",
       "sap_reference": "https://influence.sap.com/sap/ino/#/idea/380523",
-      "help": "",
+      "help": "Upha",
       "id": "7368365c79c7"
     },
     {
@@ -1531,7 +1531,7 @@
       "bosch_reference": "https://rb-tracker.bosch.com/tracker03/browse/TFMING-28192",
       "influence": "",
       "sap_reference": "",
-      "help": "",
+      "help": "Mirko - recheck critaclity with business",
       "id": "68f76d0fccca"
     },
     {
@@ -1585,7 +1585,7 @@
       "bosch_reference": "https://rb-tracker.bosch.com/tracker03/browse/TFMING-43876",
       "influence": "X",
       "sap_reference": "https://cis.influence.sap.com/ideas/CIS3766-I-191\nhttps://cis.influence.sap.com/ideas/CIS3766-I-2206",
-      "help": "https://help.sap.com/docs/CX_NG_SALES/ea5ff8b9460a43cb8765a3c07d3421fe/c2dd8a5729b54081ae246773818bc7f7.html?locale=en-US",
+      "help": "https://help.sap.com/docs/CX_NG_SALES/ea5ff8b9460a43cb8765a3c07d3421fe/c2dd8a5729b54081ae246773818bc7f7.html?locale=en-US\nUpha",
       "id": "1c2a57776876"
     },
     {
@@ -1639,7 +1639,7 @@
       "bosch_reference": "",
       "influence": "",
       "sap_reference": "",
-      "help": "",
+      "help": "Theresa",
       "id": "6592f5c45495"
     },
     {
@@ -2022,7 +2022,7 @@
     },
     {
       "component": "Business Partners",
-      "description": "Enable the use of standard fields from Sales Arrangement Account as filters in Account",
+      "description": "Enable the use of standard fields from Sales Arrangement Account as filters in Account - Product Group",
       "project": "Sales Cloud",
       "date_voiced": "2026-11-18",
       "showstopper": "",
@@ -2036,7 +2036,7 @@
       "influence": "X",
       "sap_reference": "https://cis.influence.sap.com/ideas/CIS3766-I-3429",
       "help": "",
-      "id": "e878cffe1081"
+      "id": "7c36c1185906"
     }
   ]
 }
